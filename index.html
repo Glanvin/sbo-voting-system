@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <script type="module" src="/src/js/auth/login.js" defer></script>
+  <title>Sign In | SBO Voting System</title>
+</head>
+
+<body class="light center">
+
+  <section class="card large-corner column">
+    <h2>SBO Voting System</h2>
+    <form class="login-form column" id="login-form">
+      <div class="textfield">
+        <input type="email" placeholder=" " name="email" id="email">
+        <label for="email">Email</label>
+      </div>
+      <div class="textfield">
+        <input type="password" placeholder=" " name="pswd" id="password">
+        <label for="pswd">Password</label>
+        <button type="button" class="password-toggle-btn hidden">
+          <span id="toggleIcon" class="material-symbols-outlined action-icon">
+            visibility_off
+          </span>
+        </button>
+      </div>
+      <div class="spacer"></div>
+      <button class="button" id="sign-btn" type="submit">Sign in</button>
+      <a href="#" class="button-text" id="forgot-btn">Can't sign in?</a>
+    </form>
+  </section>
+
+</body>
+
+</html>

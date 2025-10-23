@@ -1,0 +1,87 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  font-family: "Inter", sans-serif;
+
+  --svs-shape-top-corner-xlarge: 28px 28px 0 0;
+  --svs-shape-top-corner-large: 16px 16px 0 0;
+  --svs-shape-top-corner-medium: 12px 12px 0 0;
+  --svs-shape-top-corner-small: 8px 8px 0 0;
+
+  --svs-shape-start-corner-large: 16px 0 0 16px;
+  --svs-shape-start-corner-medium: 12px 0 0 12px;
+  --svs-shape-start-corner-small: 8px 0 0 8px;
+
+  --svs-shape-end-corner-large: 0 16px 16px 0;
+  --svs-shape-end-corner-medium: 12px 12px 0;
+  --svs-shape-end-corner-small: 0 8px 8px 0;
+
+  --svs-shape-round-full: 48px;
+
+  --svs-shape-round-xlarge: 28px;
+  --svs-shape-round-large: 16px;
+  --svs-shape-round-medium: 12px;
+  --svs-shape-round-small: 8px;
+  --svs-shape-round-xsmall: 4px;
+
+  /* Level 1: Corresponds to 1dp elevation in M3 (e.g., Elevated Card resting) */
+  --svs-elevation-level1: 0px 1px 3px 0px rgba(0, 0, 0, 0.3),
+    0px 1px 1px 0px rgba(0, 0, 0, 0.14), 0px 2px 1px -1px rgba(0, 0, 0, 0.12);
+
+  /* Level 2: Corresponds to 3dp elevation in M3 (e.g., App Bar scrolled) */
+  --svs-elevation-level2: 0px 3px 4px 0px rgba(0, 0, 0, 0.2),
+    0px 3px 3px 0px rgba(0, 0, 0, 0.14), 0px 1px 8px 0px rgba(0, 0, 0, 0.12);
+
+  /* Level 3: Corresponds to 6dp elevation in M3 (e.g., Modal Dialog) */
+  --svs-elevation-level3: 0px 6px 6px 0px rgba(0, 0, 0, 0.2),
+    0px 6px 6px 0px rgba(0, 0, 0, 0.14), 0px 1px 18px 0px rgba(0, 0, 0, 0.12);
+
+  /* Level 4: Corresponds to 8dp elevation in M3 (e.g., Dragged, Nav Bar pressed) */
+  --svs-elevation-level4: 0px 8px 10px 1px rgba(0, 0, 0, 0.2),
+    0px 3px 14px 2px rgba(0, 0, 0, 0.14), 0px 5px 5px -3px rgba(0, 0, 0, 0.12);
+
+  /* Level 5: Corresponds to 12dp elevation in M3 (e.g., Modal bottom sheet) */
+  --svs-elevation-level5: 0px 12px 17px 2px rgba(0, 0, 0, 0.2),
+    0px 5px 22px 4px rgba(0, 0, 0, 0.14), 0px 7px 8px -4px rgba(0, 0, 0, 0.12);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.column {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* layout.css */
+
+/* * The spacer component.
+ * It must be placed inside a Flexbox container (display: flex).
+ */
+.spacer {
+  /* * flex-grow: 1 tells the element to take up all available empty space.
+   * This is the core functionality of an Android Spacer.
+   */
+  flex-grow: 1;
+  flex-shrink: 1; /* Allows it to shrink if needed */
+  min-width: 0; /* Prevents it from forcing too much width in horizontal layouts */
+  min-height: 0; /* Prevents it from forcing too much height in vertical layouts */
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}

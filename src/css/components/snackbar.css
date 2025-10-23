@@ -1,0 +1,55 @@
+.snackbar {
+  display: flex;
+  position: fixed;
+  border: none;
+  background: var(--svs-sys-color-surface);
+  box-shadow: var(--svs-elevation-level3);
+  border-radius: var(--svs-shape-round-xsmall);
+  color: var(--svs-sys-color-on-surface);
+  transform: translateX(-50%);
+  text-align: center;
+  align-items: center;
+  opacity: 0;
+  z-index: 8;
+  font-size: 14px;
+  padding: 12px 14px;
+  left: 50%;
+  bottom: -100px;
+  transition: opacity 0.4s ease, bottom 0.4s ease;
+  height: 48px;
+  min-width: 112px;
+}
+
+.show-snackbar {
+  opacity: 1;
+  bottom: 26px;
+}
+
+.snackbar p {
+  margin-right: auto;
+  margin-left: 8px;
+}
+
+.snackbar-action-button {
+  border-radius: var(--svs-shape-round-small);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  width: 48px;
+  transition: background-color 0.2s ease;
+}
+
+.snackbar-action-button:hover {
+  background-color: rgba(var(--svs-sys-color-inverse-primary-rgb), 0.08);
+}
+
+.snackbar-action-button .action-icon {
+  font-size: 24px;
+  color: var(--svs-sys-color-on-inverse-surface);
+  margin: 0;
+}

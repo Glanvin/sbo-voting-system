@@ -1,0 +1,28 @@
+.button {
+  text-decoration: none;
+  border: none;
+  border-radius: var(--svs-shape-round-full);
+  background-color: var(--svs-sys-color-primary);
+  color: var(--svs-sys-color-on-primary);
+  height: 40px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 18px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  box-shadow: var(--svs-elevation-level1);
+}
+
+.button-text {
+  text-decoration: none;
+  border: none;
+  border-radius: var(--svs-shape-round-full);
+  color: var(--svs-sys-color-primary);
+  height: 40px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 18px;
+}

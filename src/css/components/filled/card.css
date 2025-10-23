@@ -1,0 +1,18 @@
+.card {
+  background: var(--svs-sys-color-surface-variant);
+  padding: 24px;
+  height: 500px;
+  width: 600px;
+}
+
+.card.large-corner {
+  border-radius: var(--svs-shape-round-large);
+}
+
+.card.medium-corner {
+  border-radius: var(--svs-shape-round-medium);
+}
+
+.card.small-corner {
+  border-radius: var(--svs-shape-round-small);
+}
